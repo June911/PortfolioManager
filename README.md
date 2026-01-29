@@ -1,78 +1,78 @@
-# Portfolio Manager Template
+# 投资组合管理系统
 
-A personal investment portfolio management system powered by Claude Code.
+基于 Claude Code 的个人投资组合管理系统。
 
-## Features
+## 功能特点
 
-- **Portfolio Tracking**: Track holdings across stocks, crypto, and stable assets
-- **Bucket-based Allocation**: Organize positions by conviction level (FirstCore, SecondCore, Satellite, StableFarm)
-- **Trading Plans**: Set price triggers and track execution
-- **Event Calendar**: Track earnings, macro events, and catalysts
-- **Automated Dashboard**: Generate HTML dashboard with charts
-- **Investment Analysis**: Deep research with multi-agent system (stock & crypto)
-- **Memory System**: Accumulate investment lessons over time
+- **持仓跟踪** - 管理股票、加密货币、稳定资产
+- **分桶配置** - 按信念度分层（FirstCore / SecondCore / Satellite / StableFarm）
+- **交易计划** - 设置价格触发条件，跟踪执行情况
+- **事件日历** - 跟踪财报、宏观事件、催化剂
+- **自动看板** - 生成带图表的 HTML 仪表盘
+- **投资分析** - 多 Agent 深度研究系统（股票 & 加密货币）
+- **记忆系统** - 积累投资教训
 
-## Requirements
+## 环境要求
 
 - [Claude Code](https://github.com/anthropics/claude-code) CLI
-- [Obsidian](https://obsidian.md/) (optional, for note viewing with Dataview)
-- Python 3.8+ (for price updates)
+- [Obsidian](https://obsidian.md/)（可选，用 Dataview 查看笔记）
+- Python 3.8+（用于价格更新）
 
-## Quick Start
+## 快速开始
 
-1. Clone this repo
-2. Open with Claude Code: `claude .`
-3. Try these commands:
-   - "Update prices" - fetch latest prices
-   - "Generate dashboard" - create HTML dashboard
-   - "Check events" - see upcoming events
-   - "Analyze portfolio" - get rebalancing suggestions
+1. Clone 这个 repo
+2. 用 Claude Code 打开：`claude .`
+3. 试试这些命令：
+   - "更新价格" - 获取最新价格
+   - "看板" - 生成 HTML 仪表盘
+   - "事件提醒" - 查看近期事件
+   - "分析组合" - 获取调仓建议
 
-## Directory Structure
+## 目录结构
 
 ```
 .
-├── _claude/              # Claude Code configuration
-│   ├── CLAUDE.md         # Main instructions
-│   ├── MEMORY.md         # Investment lessons
-│   ├── skills/           # Skill definitions
-│   └── agents/           # Agent configurations
-├── 0-journal/            # Daily investment journal
-├── 1-universe/           # Holdings and watchlist
-│   ├── holdings/         # Current positions
-│   └── watchlist/        # Research candidates
-├── 2-rules/              # Investment rules and principles
-├── 3-meta/               # Methodologies and mental models
-│   ├── masters/          # Investment guru notes
-│   ├── mental-models/    # Thinking frameworks
-│   └── methodologies/    # Valuation methods
-├── 4-snapshots/          # Portfolio snapshots
-├── 5-reviews/            # Periodic reviews
-├── 6-data/               # CSV data files
-│   ├── holdings.csv      # Position data
-│   ├── prices.csv        # Price history
-│   ├── trades.csv        # Trade log
-│   ├── trading-plans.csv # Price triggers
-│   ├── nav.csv           # Net asset value history
-│   ├── events.csv        # Event calendar
-│   └── cashflow.csv      # Deposits/withdrawals
-├── 7-scripts/            # Automation scripts
-│   └── update.py         # Price update & dashboard
-└── 9-outputs/            # Generated reports
+├── _claude/              # Claude Code 配置
+│   ├── CLAUDE.md         # 主指令文件
+│   ├── MEMORY.md         # 投资教训
+│   ├── skills/           # Skill 定义
+│   └── agents/           # Agent 配置
+├── 0-journal/            # 每日投资日志
+├── 1-universe/           # 持仓与观察
+│   ├── holdings/         # 当前持仓
+│   └── watchlist/        # 观察列表
+├── 2-rules/              # 投资规则与原则
+├── 3-meta/               # 方法论与思维模型
+│   ├── masters/          # 投资大师笔记
+│   ├── mental-models/    # 思维框架
+│   └── methodologies/    # 估值方法
+├── 4-snapshots/          # 组合快照
+├── 5-reviews/            # 定期复盘
+├── 6-data/               # CSV 数据文件
+│   ├── holdings.csv      # 持仓数据
+│   ├── prices.csv        # 价格历史
+│   ├── trades.csv        # 交易记录
+│   ├── trading-plans.csv # 交易计划
+│   ├── nav.csv           # 净值历史
+│   ├── events.csv        # 事件日历
+│   └── cashflow.csv      # 出入金记录
+├── 7-scripts/            # 自动化脚本
+│   └── update.py         # 价格更新 & 看板生成
+└── 9-outputs/            # 生成的报告
 ```
 
-## Key Commands
+## 常用命令
 
-| Command | Description |
-|---------|-------------|
-| "Update prices" | Fetch latest crypto & stock prices |
-| "Generate dashboard" | Create HTML portfolio dashboard |
-| "Process journal" | Extract trades from daily notes |
-| "Analyze [SYMBOL]" | Deep dive analysis |
-| "Check events" | List upcoming events |
-| "Weekly review" | Full portfolio checkup |
+| 命令 | 说明 |
+|------|------|
+| "更新价格" | 获取最新加密货币和股票价格 |
+| "看板" | 生成 HTML 组合仪表盘 |
+| "处理日志" | 从日志提取交易记录 |
+| "分析 [标的]" | 深度分析某个标的 |
+| "事件提醒" | 查看近期事件 |
+| "每周检查" | 完整组合检查 |
 
-## Data Format
+## 数据格式
 
 ### holdings.csv
 ```csv
@@ -92,25 +92,20 @@ symbol,trigger_price,direction,plan,position,triggered_date,executed,reason,crea
 BTC,35000,<,add position,5%,,,good entry,2025-01-01,
 ```
 
-## Customization
+## 自定义
 
-1. Edit `2-rules/` to define your investment principles
-2. Modify `_claude/CLAUDE.md` to adjust Claude's behavior
-3. Add your holdings to `6-data/holdings.csv`
-4. Customize bucket targets in `7-scripts/update.py`
+1. 编辑 `2-rules/` 定义你的投资原则
+2. 修改 `_claude/CLAUDE.md` 调整 Claude 行为
+3. 在 `6-data/holdings.csv` 添加你的持仓
+4. 在 `7-scripts/update.py` 自定义分桶目标
 
-## Privacy
+## 隐私说明
 
-For personal use, uncomment the data exclusions in `.gitignore` to keep your positions private:
+`.gitignore` 已默认排除个人数据目录。如需作为模板分享，示例数据位于：
+- `6-data/*.csv` - 示例持仓/交易数据
+- `0-journal/` - 示例日志
+- `1-universe/*/EXAMPLE/` - 示例研究笔记
 
-```gitignore
-# Personal data - UNCOMMENT FOR PRIVATE REPO
-0-journal/
-1-universe/holdings/*/
-6-data/*.csv
-...
-```
-
-## License
+## 许可证
 
 MIT
