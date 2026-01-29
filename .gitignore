@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Obsidian (optional - uncomment if you want to exclude)
+# .obsidian/
+
+# Personal data - UNCOMMENT THESE FOR YOUR PRIVATE REPO
+# 0-journal/
+# 1-universe/holdings/*/
+# 1-universe/watchlist/*/
+# 4-snapshots/
+# 5-reviews/
+# 6-data/*.csv
+# 9-outputs/
+# _claude/MEMORY.md
+# _claude/settings.local.json

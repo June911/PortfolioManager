@@ -1,0 +1,3 @@
+symbol,trigger_price,direction,plan,position,triggered_date,executed,reason,created_date,expired_date
+BTC,35000,<,add position,5%,,,good entry point,2025-01-01,
+ETH,2000,<,double down,3%,,,accumulation zone,2025-01-01,

@@ -1,0 +1,8 @@
+symbol,name,type,bucket,quantity,cost_basis,tags,note
+BTC,Bitcoin,crypto,FirstCore,1.5,,"layer1,store-of-value",
+ETH,Ethereum,crypto,FirstCore,10.0,,"layer1,smart-contract",
+AAPL,Apple Inc.,stock,SecondCore,50.0,,"tech,consumer",
+GOOGL,Alphabet,stock,SecondCore,20.0,,"tech,mega-cap,ai",
+SOL,Solana,crypto,Satellite,100.0,,"layer1,high-performance",
+NVDA,NVIDIA,stock,Satellite,10.0,,"tech,ai,semiconductor",
+cash,Cash,stable,StableFarm,50000.0,,cash,

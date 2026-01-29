@@ -1,0 +1,4 @@
+date,symbol,action,quantity,price,note
+2025-01-15,BTC,buy,0.5,42000,initial position
+2025-02-01,ETH,buy,5,2800,added on dip
+2025-02-15,AAPL,buy,50,185,earnings play
