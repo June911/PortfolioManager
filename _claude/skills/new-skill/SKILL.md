@@ -10,11 +10,9 @@ Follow this workflow when creating a new Claude Code Skill.
 
 ## Option A: Use Skill Seekers (Recommended for external docs/repos)
 
-If the user wants to create a skill from external documentation, GitHub repo, or PDF, use **Skill Seekers**:
+If you have [Skill Seekers](https://github.com/anthropics/skill-seekers) installed, you can auto-generate skills from external documentation:
 
 ```bash
-cd /Users/june/Desktop/投资的一切/Skill_Seekers && source venv/bin/activate
-
 # From documentation website
 skill-seekers scrape --url <docs-url> --name <skill-name> --enhance-local
 
@@ -24,7 +22,7 @@ skill-seekers github --repo <owner/repo> --name <skill-name>
 # From PDF file
 skill-seekers pdf --file <path-to-pdf> --name <skill-name>
 
-# Install to project directory (default)
+# Install to project directory
 cp -r output/<skill-name> .claude/skills/
 ```
 
@@ -87,8 +85,8 @@ Clear, step-by-step guidance...
 ## 4) Apply best practices checklist
 
 ### Naming
-- [ ] **REQUIRED**: Use `1k-` prefix for all OneKey project skills: `1k-date-formatting`, `1k-transaction-handling`
-- [ ] Use gerund form after prefix: `1k-processing-pdfs`, `1k-analyzing-code`, `1k-creating-commits`
+- [ ] Use descriptive kebab-case names: `date-formatting`, `transaction-handling`
+- [ ] Consider using gerund form: `processing-pdfs`, `analyzing-code`, `creating-commits`
 - [ ] Max 64 chars, lowercase letters/numbers/hyphens only
 - [ ] No reserved words: "anthropic", "claude"
 
@@ -124,7 +122,7 @@ After gathering requirements and applying best practices:
 
 ```yaml
 ---
-name: 1k-generating-commit-messages
+name: generating-commit-messages
 description: Generates clear commit messages from git diffs. Use when writing commit messages or reviewing staged changes.
 ---
 
@@ -143,8 +141,6 @@ description: Generates clear commit messages from git diffs. Use when writing co
 - Use present tense
 - Explain what and why, not how
 ```
-
-> **Note**: All OneKey project skills MUST use the `1k-` prefix in the skill name.
 
 ## Anti-patterns to avoid
 
